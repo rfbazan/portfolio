@@ -11,7 +11,7 @@ export const experiences = [
     stack: ['Automation', 'Python', 'SQL'],
     bullets: [
       'Built several Python programs that interact with our databases, automating tasks that used to take hours.',
-      'Created a Python GUI tool that turns a 10-step Windows workflow for new settings into one click for our 10-person group.',
+      'Created a Python GUI tool that turns a 16-step Windows workflow for new settings into one click for our 10-person group.',
       'Now building Python wrappers around our predefined SQL queries so engineers can use them more easily.',
     ],
     logo: `${base}images/ITC.png`,
